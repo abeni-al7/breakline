@@ -52,7 +52,8 @@ function operations(spec: Spec): Map<string, Op> {
         })
       collect(shared, [...item.path])
       collect(own, [...item.path, m])
-      out.set(`${m} ${routeKey(path)}`, { path, method: m, op, at: [...item.path, m], params: [...params.values()] })
+      const key = `${m} ${routeKey(path)}`
+      if (!out.has(key)) out.set(key, { path, method: m, op, at: [...item.path, m], params: [...params.values()] })
     }
   }
   return out
