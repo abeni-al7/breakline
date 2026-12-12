@@ -1,0 +1,40 @@
+:root {
+  /* The inspection bench: surface-plate grey, report paper, drawing grid. */
+  --ground: #dcdcd8;
+  --sheet: #fbfbf9;
+  --sheet-2: #f0f0ec;
+  --paper: #fcfcfa;
+  --grid: #ecece6;
+  --rule: #c5c6c0;
+  --rule-2: #dfe0da;
+
+  --ink: #17191a;
+  --ink-2: #474b4d;
+  --ink-3: #64696b;
+
+  /* Machine-tool charcoal. */
+  --shell: #26292b;
+  --shell-2: #3a3e41;
+  --shell-tint: #e3e6e6;
+  --on-shell: #eef0ef;
+  --on-shell-2: #b8bdbd;
+
+  /* Gauge red: breaking only, the no-go end. */
+  --red: #c0392b;
+  --red-ink: #9e2a1f;
+  /* Tolerance ochre: may break only. */
+  --ochre: #a86b12;
+  --ochre-ink: #855307;
+
+  --sans: 'Instrument Sans', system-ui, sans-serif;
+  --mono: 'Chivo Mono', ui-monospace, monospace;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
