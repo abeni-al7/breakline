@@ -24,9 +24,9 @@ export function VerdictBand({ report }: { report: Report }) {
             <strong className="mono">{report.bump}</strong>
           </p>
           {d && (
-            <p className={`bump-declared mono${d.short ? ' is-short' : ''}`}>
+            <p className={`bump-declared mono${d.short ? (report.bump === 'major' ? ' is-short is-breaking' : ' is-short') : ''}`}>
               {d.from} to {d.to}, {d.bump === 'none' ? 'unchanged' : `declared ${d.bump}`}
-              {d.short && <span className="bump-warn">: too small for these changes</span>}
+              {d.short && <span>: too small for these changes</span>}
             </p>
           )}
         </div>

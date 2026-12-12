@@ -42,7 +42,7 @@ code,
 }
 
 code {
-  font-size: 0.82em;
+  font-size: 0.8125rem;
   overflow-wrap: anywhere;
 }
 
@@ -150,7 +150,7 @@ a {
 
 .menu {
   position: absolute;
-  top: calc(100% + 6px);
+  top: calc(100% + var(--s-2));
   right: 0;
   z-index: 20;
   width: min(380px, 90vw);
@@ -164,7 +164,7 @@ a {
 
 .menu button {
   display: grid;
-  gap: 2px;
+  gap: var(--s-1);
   width: 100%;
   padding: var(--s-3) var(--s-4);
   border: 0;
@@ -401,55 +401,6 @@ a {
 }
 
 /* Findings. */
-.findings {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.findings li {
-  display: grid;
-  gap: var(--s-2);
-  padding: var(--s-4) var(--s-5);
-  border-bottom: 1px solid var(--rule-2);
-  transition: background-color 300ms var(--ease);
-}
-
-.findings li:last-child {
-  border-bottom: 0;
-}
-
-.findings li.is-lit {
-  background: var(--shell-tint);
-}
-
-.findings p {
-  max-width: 80ch;
-}
-
-.finding-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: var(--s-2);
-}
-
-.finding-n {
-  color: var(--ink-3);
-}
-
-.finding-where {
-  color: var(--ink-2);
-  font-size: 0.9375rem;
-}
-
-.fix {
-  color: var(--ink-2);
-}
-
-.fix strong {
-  color: var(--ink);
-}
 
 .inline-row {
   display: flex;
@@ -516,11 +467,11 @@ a {
 }
 
 .cite {
-  padding: 0 2px;
+  padding: 0 var(--s-1);
   border: 0;
   background: none;
   color: var(--ink);
-  font: 600 0.875rem var(--mono);
+  font: 700 0.875rem var(--mono);
   text-decoration: underline;
   text-underline-offset: 3px;
   cursor: pointer;
@@ -554,56 +505,8 @@ a {
 }
 
 /* Code views. */
-.code-scroll {
-  max-height: 640px;
-  overflow: auto;
-  margin: 0 var(--s-5) var(--s-5);
-  border: 1px solid var(--ink-3);
-}
-
-.code-lines {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-.code-lines td {
-  padding: 0 var(--s-2);
-  vertical-align: top;
-}
-
-.code-lines .ln {
-  width: 1%;
-  color: var(--ink-3);
-  font-size: 0.75rem;
-  text-align: right;
-  white-space: nowrap;
-  user-select: none;
-}
-
-.code-lines .chg {
-  width: 1%;
-  white-space: nowrap;
-}
-
-.chg-word {
-  color: var(--ink);
-  font-size: 0.75rem;
-  font-weight: 700;
-}
-
-.code-lines .src {
-  font-size: 0.8125rem;
-  line-height: 1.6;
-  white-space: pre;
-}
-
-.code-lines tr.is-changed td {
-  background: var(--sheet-2);
-}
-
-.code-lines tr.is-changed .src {
-  color: var(--ink);
-  font-weight: 700;
+.code-input {
+  height: 300px;
 }
 
 @media (max-width: 900px) {
@@ -611,7 +514,7 @@ a {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  /* One column: the input first, then the reading, then the rest of the left column. */
+  /* One column: the reading first, then the documents, then share and explain. */
   .col-left,
   .col-right {
     display: contents;
@@ -689,9 +592,6 @@ a {
     padding-inline: var(--s-4);
   }
 
-  .code-scroll {
-    margin-inline: var(--s-4);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -701,10 +601,6 @@ a {
     transition: none !important;
     scroll-behavior: auto !important;
   }
-}
-
-.code-input {
-  height: 300px;
 }
 
 .doc-meta {
@@ -745,8 +641,12 @@ a {
 }
 
 .bump-declared.is-short {
-  color: var(--red-ink);
+  color: var(--ink);
   font-weight: 700;
+}
+
+.bump-declared.is-breaking {
+  color: var(--red-ink);
 }
 
 .bump strong {
@@ -763,10 +663,6 @@ a {
 }
 
 /* The inspection chart: drawing-grid paper, one row per operation, two gauges. */
-.panel {
-  min-width: 0;
-}
-
 .chart-scroll {
   margin: 0 var(--s-5) var(--s-5);
   overflow-x: auto;
@@ -780,10 +676,6 @@ a {
   width: 100%;
   border-collapse: collapse;
   table-layout: fixed;
-}
-
-.chart .w-op {
-  width: auto;
 }
 
 .chart .w-gauge {

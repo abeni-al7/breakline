@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T18:57:40+00:00",
+  "title": "Design System: Breakline",
+  "extensions": {
+    "colorMeta": {
+      "shell": {
+        "role": "primary",
+        "displayName": "Machine-Tool Charcoal",
+        "canonical": "#26292b",
+        "oklch": "oklch(27.9% 0.006 237)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232425",
+          "#3e4042",
+          "#5b5e60",
+          "#7a7e80",
+          "#9c9fa1",
+          "#c2c4c6",
+          "#edeff0"
+        ]
+      },
+      "shell-2": {
+        "role": "primary",
+        "displayName": "Charcoal, Lit",
+        "canonical": "#3a3e41",
+        "oklch": "oklch(36.1% 0.007 240)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#222426",
+          "#3d4042",
+          "#5a5e61",
+          "#7a7e81",
+          "#9b9fa2",
+          "#c1c4c7",
+          "#edeff0"
+        ]
+      },
+      "shell-tint": {
+        "role": "primary",
+        "displayName": "Charcoal Tint",
+        "canonical": "#e3e6e6",
+        "oklch": "oklch(92.3% 0.003 197)",
+        "tonalRamp": [
+          "#0a0b0b",
+          "#232424",
+          "#3e4040",
+          "#5c5e5e",
+          "#7b7e7e",
+          "#9d9f9f",
+          "#c3c4c4",
+          "#edefef"
+        ]
+      },
+      "on-shell": {
+        "role": "primary",
+        "displayName": "Band Lettering",
+        "canonical": "#eef0ef",
+        "oklch": "oklch(95.3% 0.003 165)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#232424",
+          "#3f403f",
+          "#5c5e5d",
+          "#7c7e7d",
+          "#9d9f9e",
+          "#c3c4c4",
+          "#eeefee"
+        ]
+      },
+      "on-shell-2": {
+        "role": "primary",
+        "displayName": "Band Lettering, Dim",
+        "canonical": "#b8bdbd",
+        "oklch": "oklch(79.4% 0.006 197)",
+        "tonalRamp": [
+          "#0a0b0b",
+          "#222424",
+          "#3d4040",
+          "#5a5e5e",
+          "#7a7e7e",
+          "#9b9f9f",
+          "#c2c5c5",
+          "#edefef"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Gauge Red",
+        "canonical": "#c0392b",
+        "oklch": "oklch(54.3% 0.174 30)",
+        "tonalRamp": [
+          "#220000",
+          "#490402",
+          "#751810",
+          "#a32d21",
+          "#cc4e3e",
+          "#e67b6b",
+          "#ffaa9c",
+          "#ffddd2"
+        ]
+      },
+      "red-ink": {
+        "role": "secondary",
+        "displayName": "Gauge Red Ink",
+        "canonical": "#9e2a1f",
+        "oklch": "oklch(46.7% 0.154 30)",
+        "tonalRamp": [
+          "#200000",
+          "#460b06",
+          "#702018",
+          "#9d372b",
+          "#c45647",
+          "#df8072",
+          "#fbada1",
+          "#ffdfd6"
+        ]
+      },
+      "ochre": {
+        "role": "tertiary",
+        "displayName": "Tolerance Ochre",
+        "canonical": "#a86b12",
+        "oklch": "oklch(58.0% 0.121 69)",
+        "tonalRamp": [
+          "#180600",
+          "#391c00",
+          "#5d3500",
+          "#845000",
+          "#a96f23",
+          "#c5935b",
+          "#e4bc91",
+          "#ffe9cb"
+        ]
+      },
+      "ochre-ink": {
+        "role": "tertiary",
+        "displayName": "Tolerance Ochre Ink",
+        "canonical": "#855307",
+        "oklch": "oklch(48.8% 0.104 69)",
+        "tonalRamp": [
+          "#160700",
+          "#361d00",
+          "#593706",
+          "#7f5318",
+          "#a37237",
+          "#c09566",
+          "#e0bd99",
+          "#ffead0"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Surface-Plate Grey",
+        "canonical": "#dcdcd8",
+        "oklch": "oklch(89.3% 0.005 107)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#242422",
+          "#40403d",
+          "#5e5e5b",
+          "#7d7d7a",
+          "#9e9e9c",
+          "#c4c4c2",
+          "#eeeeed"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "canonical": "#fbfbf9",
+        "oklch": "oklch(98.8% 0.003 106)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242423",
+          "#40403f",
+          "#5e5e5c",
+          "#7d7d7c",
+          "#9e9e9d",
+          "#c4c4c3",
+          "#eeeeee"
+        ]
+      },
+      "sheet-2": {
+        "role": "neutral",
+        "displayName": "Sheet, Shaded",
+        "canonical": "#f0f0ec",
+        "oklch": "oklch(95.4% 0.005 106)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#242422",
+          "#40403d",
+          "#5e5e5b",
+          "#7d7d7a",
+          "#9e9e9c",
+          "#c4c4c2",
+          "#eeeeed"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Report Paper",
+        "canonical": "#fcfcfa",
+        "oklch": "oklch(99.1% 0.003 106)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242423",
+          "#40403f",
+          "#5e5e5c",
+          "#7d7d7c",
+          "#9e9e9d",
+          "#c4c4c3",
+          "#eeeeee"
+        ]
+      },
+      "grid": {
+        "role": "neutral",
+        "displayName": "Drawing Grid",
+        "canonical": "#ecece6",
+        "oklch": "oklch(94.1% 0.008 107)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#242422",
+          "#40403c",
+          "#5e5e59",
+          "#7e7e79",
+          "#9f9f9a",
+          "#c4c4c1",
+          "#efefec"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#c5c6c0",
+        "oklch": "oklch(82.4% 0.008 114)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#242422",
+          "#3f403c",
+          "#5d5e59",
+          "#7d7e79",
+          "#9e9f9a",
+          "#c4c4c1",
+          "#eeefec"
+        ]
+      },
+      "rule-2": {
+        "role": "neutral",
+        "displayName": "Faint Rule",
+        "canonical": "#dfe0da",
+        "oklch": "oklch(90.4% 0.008 114)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#242422",
+          "#3f403d",
+          "#5d5e59",
+          "#7d7e79",
+          "#9e9f9a",
+          "#c4c4c1",
+          "#eeefec"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#17191a",
+        "oklch": "oklch(21.2% 0.004 229)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232425",
+          "#3e4041",
+          "#5c5e5f",
+          "#7b7e7f",
+          "#9d9fa0",
+          "#c3c4c5",
+          "#edefef"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink, Second",
+        "canonical": "#474b4d",
+        "oklch": "oklch(41.0% 0.006 229)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#222425",
+          "#3d4042",
+          "#5a5e60",
+          "#7a7e80",
+          "#9b9fa1",
+          "#c2c4c6",
+          "#edeff0"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink, Third",
+        "canonical": "#64696b",
+        "oklch": "oklch(51.7% 0.007 224)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#222425",
+          "#3d4042",
+          "#5a5e60",
+          "#797e80",
+          "#9b9fa1",
+          "#c1c5c6",
+          "#eceff0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The verdict sentence only."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "\"Breakline\" beside its gauge glyph; the empty-state heading."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Panel titles; verdict figures and the bump use this size in bold mono."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and gauge words; intros 75ch, verdict line 48ch, footer 90ch."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Hints, example story, problems list, citation summaries, footer."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Every button; tabs at 1rem."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Chart column heads (700), change side and location, menu descriptions."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "Grade tags."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Document textareas, part numbers, gauge counts, line references, changelog, inline code."
+      },
+      "data-small": {
+        "displayName": "Data Small",
+        "purpose": "Document title and OpenAPI version beside a panel title, declared versions, change numbers."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tab-selected-rule",
+        "value": "inset 0 3px 0 var(--ink)",
+        "purpose": "Top rule on the selected Share/Explain tab; a rule, not elevation. The system has no elevation shadows."
+      }
+    ],
+    "focus": {
+      "value": "2px solid var(--shell); outline-offset 2px",
+      "onBand": "outline-color var(--on-shell)",
+      "inputs": "border turns ink, no ring",
+      "menuItems": "outline-offset -2px"
+    },
+    "selection": {
+      "background": "var(--shell-tint)",
+      "color": "var(--ink)"
+    },
+    "drawingGrid": {
+      "value": "linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px)",
+      "size": "12px 12px",
+      "ground": "var(--paper)",
+      "purpose": "The inspection chart only; hard-stop printed lines, not shading."
+    },
+    "plugGauge": {
+      "viewBox": "0 0 120 20",
+      "maxWidth": "96px",
+      "stroke": "1.5px var(--ink)",
+      "parts": {
+        "go": "rect 1,6 34x8",
+        "handle": "rect 35,3 50x14 fill sheet-2, four 1px ink-3 knurl diagonals",
+        "check": "rect 74,3 11x14",
+        "nogo": "rect 85,4 34x12"
+      },
+      "states": {
+        "nogo": "NO GO pin fill and stroke red",
+        "check": "check band fill ochre",
+        "go": "GO pin fill ink",
+        "none": "all strokes rule"
+      }
+    },
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All state transitions."
+      },
+      {
+        "name": "state",
+        "value": "160ms",
+        "purpose": "Button background and border changes."
+      },
+      {
+        "name": "scroll",
+        "value": "scrollIntoView smooth",
+        "purpose": "Opening a chart row scrolls to the changes; a citation scrolls its change to centre; Share/Explain scroll to the tabs."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition: none; scroll-behavior: auto",
+        "purpose": "prefers-reduced-motion removes every transition."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "chart-stack",
+        "value": "1180px"
+      },
+      {
+        "name": "one-column",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      },
+      {
+        "name": "gauge-wrap",
+        "value": "480px"
+      }
+    ],
+    "layout": {
+      "maxWidth": "1600px",
+      "columns": "4fr 8fr",
+      "gutter": "24px",
+      "verdictSplit": "5fr 6fr",
+      "chartRow": "48px",
+      "chartHead": "40px",
+      "gaugeColumn": "clamp(240px, 19vw, 280px)",
+      "headerMinHeight": "56px",
+      "controlMinHeight": "44px"
+    }
+  },
+  "components": [
+    {
+      "name": "Bar Button",
+      "kind": "button",
+      "refersTo": "button-bar",
+      "description": "Header actions on the charcoal band: Examples, Share, Explain, each with a 16px stroke icon.",
+      "html": "<div class=\"ds-bar\"><button class=\"ds-btn ds-btn-bar\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"/><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"/><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"/></svg> Share</button></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font-family:var(--sans,'Instrument Sans',system-ui,sans-serif);font-weight:700;font-size:0.9375rem;line-height:1;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--shell,#26292b);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-bar{background:var(--shell,#26292b);padding:8px;}.ds-btn-bar{border-color:var(--on-shell-2,#b8bdbd);color:var(--on-shell,#eef0ef);}.ds-btn-bar:hover:not(:disabled){background:var(--shell-2,#3a3e41);}.ds-btn-bar:focus-visible{outline-color:var(--on-shell,#eef0ef);}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "The primary action inside a panel: Make a link, Copy link, Explain these changes, Copy markdown.",
+      "html": "<button class=\"ds-btn ds-btn-ink\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"/><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"/><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"/></svg> Make a link</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font-family:var(--sans,'Instrument Sans',system-ui,sans-serif);font-weight:700;font-size:0.9375rem;line-height:1;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--shell,#26292b);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-btn-ink{background:var(--ink,#17191a);color:var(--sheet,#fbfbf9);}.ds-btn-ink:hover:not(:disabled){background:var(--shell,#26292b);}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary action: Show every operation.",
+      "html": "<button class=\"ds-btn ds-btn-quiet\">Show every operation</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font-family:var(--sans,'Instrument Sans',system-ui,sans-serif);font-weight:700;font-size:0.9375rem;line-height:1;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--shell,#26292b);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-btn-quiet{border-color:var(--ink-3,#64696b);color:var(--ink,#17191a);background:var(--sheet,#fbfbf9);}.ds-btn-quiet:hover:not(:disabled){background:var(--sheet-2,#f0f0ec);}"
+    },
+    {
+      "name": "Document Panel",
+      "kind": "input",
+      "refersTo": "input-code",
+      "description": "A document panel: title strip with the OpenAPI version in small mono, a mono textarea, a hint.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-panel-title\">In use now <span class=\"ds-meta\">Orders API, OpenAPI 3.0.3</span></h2><div class=\"ds-panel-body\"><textarea class=\"ds-code\" spellcheck=\"false\" wrap=\"off\">openapi: 3.0.3\ninfo:\n  title: Orders API\n  version: 1.4.0\npaths:\n  /orders:</textarea><p class=\"ds-hint\">The version clients are built against. YAML or JSON.</p></div></section>",
+      "css": ".ds-panel{border:1px solid var(--rule,#c5c6c0);background:var(--sheet,#fbfbf9);color:var(--ink,#17191a);font-family:var(--sans,'Instrument Sans',system-ui,sans-serif);}.ds-panel-title{margin:0;padding:12px 24px;border-bottom:1px solid var(--rule,#c5c6c0);background:var(--sheet-2,#f0f0ec);font-size:1.1875rem;font-weight:700;line-height:1.3;}.ds-meta{margin-left:12px;color:var(--ink-2,#474b4d);font-family:var(--mono,'Chivo Mono',ui-monospace,monospace);font-size:0.75rem;font-weight:400;}.ds-panel-body{display:grid;gap:12px;padding:16px 24px 24px;}.ds-code{width:100%;height:160px;padding:12px;border:1px solid var(--ink-3,#64696b);border-radius:0;background:var(--sheet,#fbfbf9);color:var(--ink,#17191a);font-family:var(--mono,'Chivo Mono',ui-monospace,monospace);font-size:0.8125rem;line-height:1.6;resize:vertical;}.ds-code:focus{border-color:var(--ink,#17191a);outline:none;}.ds-hint{margin:0;color:var(--ink-2,#474b4d);font-size:0.9375rem;}"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Share and Explain: two full-width 44px tabs; the selected one carries a 3px inset ink rule on top.",
+      "html": "<div class=\"ds-tablist\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\" class=\"is-on\">Share</button><button role=\"tab\" aria-selected=\"false\">Explain</button></div>",
+      "css": ".ds-tablist{display:flex;border:1px solid var(--rule,#c5c6c0);}.ds-tablist button{flex:1;min-height:44px;border:0;border-radius:0;background:var(--sheet-2,#f0f0ec);color:var(--ink-2,#474b4d);font-family:var(--sans,'Instrument Sans',system-ui,sans-serif);font-size:1rem;font-weight:700;cursor:pointer;}.ds-tablist button+button{border-left:1px solid var(--rule,#c5c6c0);}.ds-tablist button.is-on{background:var(--sheet,#fbfbf9);color:var(--ink,#17191a);box-shadow:inset 0 3px 0 var(--ink,#17191a);}.ds-tablist button:focus-visible{outline:2px solid var(--shell,#26292b);outline-offset:2px;}"
+    },
+    {
+      "name": "Verdict Band",
+      "kind": "card",
+      "refersTo": "verdict",
+      "description": "The verdict sentence beside the bump stub and the counts by grade.",
+      "html": "<section class=\"ds-verdict\"><div class=\"ds-vt\"><h2>This change breaks existing clients</h2><p>Clients built against the current version will be rejected or misread a response after this ships.</p></div><div class=\"ds-vs\"><div class=\"ds-bump\"><p class=\"ds-bl\"><span>Version bump needed</span><strong>major</strong></p><p class=\"ds-bd\">1.4.0 to 2.0.0, declared major</p></div><dl class=\"ds-facts\"><div class=\"is-breaking\"><dd>11</dd><dt>Breaking changes</dt></div><div class=\"is-risky\"><dd>3</dd><dt>May break some clients</dt></div><div><dd>5</dd><dt>Safe changes</dt></div></dl></div></section>",
+      "css": ".ds-verdict{display:grid;grid-template-columns:5fr 6fr;border:1px solid var(--ink,#17191a);background:var(--sheet,#fbfbf9);color:var(--ink,#17191a);font-family:var(--sans,'Instrument Sans',system-ui,sans-serif);}.ds-vt{display:grid;align-content:center;gap:8px;padding:24px;}.ds-vt h2{margin:0;font-size:clamp(1.5rem,1.1rem + 1vw,2.125rem);line-height:1.15;font-weight:700;text-wrap:balance;}.ds-vt p{margin:0;max-width:48ch;color:var(--ink-2,#474b4d);}.ds-vs{display:grid;align-content:center;border-left:1px solid var(--rule,#c5c6c0);}.ds-bump{display:grid;gap:4px;padding:12px 24px;border-bottom:2px dashed var(--ink-3,#64696b);color:var(--ink-2,#474b4d);}.ds-bump p{margin:0;}.ds-bl{display:flex;justify-content:space-between;align-items:baseline;gap:12px;}.ds-bl strong{color:var(--ink,#17191a);font-family:var(--mono,'Chivo Mono',ui-monospace,monospace);font-size:1.1875rem;}.ds-bd{font-family:var(--mono,'Chivo Mono',ui-monospace,monospace);font-size:0.75rem;}.ds-facts{margin:0;padding:12px 24px;}.ds-facts div{display:flex;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px solid var(--rule-2,#dfe0da);}.ds-facts div:last-child{border-bottom:0;}.ds-facts dd{min-width:3ch;margin:0;font-family:var(--mono,'Chivo Mono',ui-monospace,monospace);font-size:1.1875rem;font-weight:700;text-align:right;}.ds-facts dt{color:var(--ink-2,#474b4d);}.ds-facts .is-breaking dd{color:var(--red-ink,#9e2a1f);}.ds-facts .is-risky dd{color:var(--ochre-ink,#855307);}"
+    },
+    {
+      "name": "Inspection Chart",
+      "kind": "custom",
+      "refersTo": "chart-row",
+      "description": "Signature: one 48px row per changed operation on drawing-grid paper, with a plug gauge for each side of the wire.",
+      "html": "<div class=\"ds-chart-scroll\"><table class=\"ds-chart\"><thead><tr><th>Operation</th><th>Clients sending</th><th>Clients reading</th></tr></thead><tbody><tr class=\"is-open\"><th><button class=\"ds-op\"><b>GET</b> /orders</button></th><td class=\"ds-cell is-nogo\"><span class=\"ds-gauge\"><svg class=\"ds-plug is-nogo\" viewBox=\"0 0 120 20\" aria-hidden=\"true\"><rect class=\"ds-plug-go\" x=\"1\" y=\"6\" width=\"34\" height=\"8\"/><rect class=\"ds-plug-handle\" x=\"35\" y=\"3\" width=\"50\" height=\"14\"/><path class=\"ds-plug-knurl\" d=\"M41 17 L49 3 M49 17 L57 3 M57 17 L65 3 M65 17 L73 3\"/><rect class=\"ds-plug-check\" x=\"74\" y=\"3\" width=\"11\" height=\"14\"/><rect class=\"ds-plug-nogo\" x=\"85\" y=\"4\" width=\"34\" height=\"12\"/></svg><span class=\"ds-gauge-word\">No go</span><span class=\"ds-count\">1 of 3</span></span></td><td class=\"ds-cell is-check\"><span class=\"ds-gauge\"><svg class=\"ds-plug is-check\" viewBox=\"0 0 120 20\" aria-hidden=\"true\"><rect class=\"ds-plug-go\" x=\"1\" y=\"6\" width=\"34\" height=\"8\"/><rect class=\"ds-plug-handle\" x=\"35\" y=\"3\" width=\"50\" height=\"14\"/><path class=\"ds-plug-knurl\" d=\"M41 17 L49 3 M49 17 L57 3 M57 17 L65 3 M65 17 L73 3\"/><rect class=\"ds-plug-check\" x=\"74\" y=\"3\" width=\"11\" height=\"14\"/><rect class=\"ds-plug-nogo\" x=\"85\" y=\"4\" width=\"34\" height=\"12\"/></svg><span class=\"ds-gauge-word\">Check</span><span class=\"ds-count\">1 of 2</span></span></td></tr><tr><th><button class=\"ds-op\"><b>GET</b> /orders/{orderId}</button></th><td class=\"ds-cell is-go\"><span class=\"ds-gauge\"><svg class=\"ds-plug is-go\" viewBox=\"0 0 120 20\" aria-hidden=\"true\"><rect class=\"ds-plug-go\" x=\"1\" y=\"6\" width=\"34\" height=\"8\"/><rect class=\"ds-plug-handle\" x=\"35\" y=\"3\" width=\"50\" height=\"14\"/><path class=\"ds-plug-knurl\" d=\"M41 17 L49 3 M49 17 L57 3 M57 17 L65 3 M65 17 L73 3\"/><rect class=\"ds-plug-check\" x=\"74\" y=\"3\" width=\"11\" height=\"14\"/><rect class=\"ds-plug-nogo\" x=\"85\" y=\"4\" width=\"34\" height=\"12\"/></svg><span class=\"ds-gauge-word\">Go</span><span class=\"ds-count\">1</span></span></td><td class=\"ds-cell is-nogo\"><span class=\"ds-gauge\"><svg class=\"ds-plug is-nogo\" viewBox=\"0 0 120 20\" aria-hidden=\"true\"><rect class=\"ds-plug-go\" x=\"1\" y=\"6\" width=\"34\" height=\"8\"/><rect class=\"ds-plug-handle\" x=\"35\" y=\"3\" width=\"50\" height=\"14\"/><path class=\"ds-plug-knurl\" d=\"M41 17 L49 3 M49 17 L57 3 M57 17 L65 3 M65 17 L73 3\"/><rect class=\"ds-plug-check\" x=\"74\" y=\"3\" width=\"11\" height=\"14\"/><rect class=\"ds-plug-nogo\" x=\"85\" y=\"4\" width=\"34\" height=\"12\"/></svg><span class=\"ds-gauge-word\">No go</span><span class=\"ds-count\">3 of 5</span></span></td></tr><tr><th><button class=\"ds-op\"><b>DELETE</b> /orders/{id}</button></th><td class=\"ds-cell is-nogo\"><span class=\"ds-gauge\"><svg class=\"ds-plug is-nogo\" viewBox=\"0 0 120 20\" aria-hidden=\"true\"><rect class=\"ds-plug-go\" x=\"1\" y=\"6\" width=\"34\" height=\"8\"/><rect class=\"ds-plug-handle\" x=\"35\" y=\"3\" width=\"50\" height=\"14\"/><path class=\"ds-plug-knurl\" d=\"M41 17 L49 3 M49 17 L57 3 M57 17 L65 3 M65 17 L73 3\"/><rect class=\"ds-plug-check\" x=\"74\" y=\"3\" width=\"11\" height=\"14\"/><rect class=\"ds-plug-nogo\" x=\"85\" y=\"4\" width=\"34\" height=\"12\"/></svg><span class=\"ds-gauge-word\">No go</span><span class=\"ds-count\">1 of 1</span></span></td><td class=\"ds-cell is-none\"><span class=\"ds-gauge\"><svg class=\"ds-plug is-none\" viewBox=\"0 0 120 20\" aria-hidden=\"true\"><rect class=\"ds-plug-go\" x=\"1\" y=\"6\" width=\"34\" height=\"8\"/><rect class=\"ds-plug-handle\" x=\"35\" y=\"3\" width=\"50\" height=\"14\"/><path class=\"ds-plug-knurl\" d=\"M41 17 L49 3 M49 17 L57 3 M57 17 L65 3 M65 17 L73 3\"/><rect class=\"ds-plug-check\" x=\"74\" y=\"3\" width=\"11\" height=\"14\"/><rect class=\"ds-plug-nogo\" x=\"85\" y=\"4\" width=\"34\" height=\"12\"/></svg><span class=\"ds-gauge-word\">Unchanged</span></span></td></tr></tbody></table></div>",
+      "css": ".ds-chart-scroll{overflow-x:auto;border:1px solid var(--rule,#c5c6c0);background-color:var(--paper,#fcfcfa);background-image:linear-gradient(var(--grid,#ecece6) 1px,transparent 1px),linear-gradient(90deg,var(--grid,#ecece6) 1px,transparent 1px);background-size:12px 12px;}.ds-chart{width:100%;border-collapse:collapse;font-family:var(--sans,'Instrument Sans',system-ui,sans-serif);color:var(--ink,#17191a);}.ds-chart th,.ds-chart td{padding:0 12px;border-bottom:1px solid var(--rule,#c5c6c0);text-align:left;}.ds-chart thead th{height:40px;border-bottom:2px solid var(--ink,#17191a);color:var(--ink-2,#474b4d);font-size:0.875rem;font-weight:700;}.ds-chart tbody tr{height:48px;}.ds-chart tbody tr.is-open{outline:2px solid var(--ink,#17191a);outline-offset:-2px;background:var(--shell-tint,#e3e6e6);}.ds-chart tbody tr.is-open .ds-op{font-weight:700;}.ds-op{width:100%;min-height:44px;padding:0;border:0;background:none;color:var(--ink,#17191a);font-family:var(--mono,'Chivo Mono',ui-monospace,monospace);font-size:0.8125rem;font-weight:400;text-align:left;cursor:pointer;}.ds-op:hover{text-decoration:underline;text-underline-offset:3px;}.ds-op:focus-visible{outline:2px solid var(--shell,#26292b);outline-offset:2px;}.ds-gauge{display:flex;align-items:center;gap:8px;}.ds-gauge-word{min-width:72px;font-weight:700;white-space:nowrap;}.ds-count{color:var(--ink-2,#474b4d);font-family:var(--mono,'Chivo Mono',ui-monospace,monospace);font-size:0.8125rem;white-space:nowrap;}.ds-plug{flex:none;width:96px;height:auto;}.ds-plug rect{stroke:var(--ink,#17191a);stroke-width:1.5;fill:var(--paper,#fcfcfa);}.ds-plug .ds-plug-handle{fill:var(--sheet-2,#f0f0ec);}.ds-plug .ds-plug-knurl{stroke:var(--ink-3,#64696b);stroke-width:1;}.ds-plug .ds-plug-check{fill:none;stroke:none;}.ds-plug.is-none rect,.ds-plug.is-none .ds-plug-knurl{stroke:var(--rule,#c5c6c0);}.ds-plug.is-go .ds-plug-go{fill:var(--ink,#17191a);}.ds-plug.is-nogo .ds-plug-nogo{fill:var(--red,#c0392b);stroke:var(--red,#c0392b);}.ds-plug.is-check .ds-plug-check{fill:var(--ochre,#a86b12);}.ds-cell.is-nogo .ds-gauge-word{color:var(--red-ink,#9e2a1f);}.ds-cell.is-check .ds-gauge-word{color:var(--ochre-ink,#855307);}.ds-cell.is-none .ds-gauge-word{color:var(--ink-3,#64696b);font-weight:400;}"
+    },
+    {
+      "name": "Grade Tag",
+      "kind": "chip",
+      "refersTo": "grade-breaking",
+      "description": "Breaks clients (filled red), May break some (ochre outline), Safe (ink outline).",
+      "html": "<p class=\"ds-grades\"><span class=\"ds-n\">C1</span><span class=\"ds-grade ds-grade-breaking\">Breaks clients</span><span class=\"ds-grade ds-grade-risky\">May break some</span><span class=\"ds-grade\">Safe</span><span class=\"ds-side\">Clients sending</span></p>",
+      "css": ".ds-grades{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;font-family:var(--sans,'Instrument Sans',system-ui,sans-serif);color:var(--ink,#17191a);}.ds-n{color:var(--ink-3,#64696b);font-family:var(--mono,'Chivo Mono',ui-monospace,monospace);font-size:0.75rem;}.ds-grade{padding:0 8px;border:1px solid var(--ink,#17191a);border-radius:0;font-size:0.8125rem;font-weight:700;}.ds-grade-breaking{border-color:var(--red,#c0392b);background:var(--red,#c0392b);color:var(--paper,#fcfcfa);}.ds-grade-risky{border-color:var(--ochre-ink,#855307);color:var(--ochre-ink,#855307);}.ds-side{color:var(--ink-2,#474b4d);font-size:0.875rem;}"
+    },
+    {
+      "name": "Examples Menu",
+      "kind": "nav",
+      "refersTo": "menu",
+      "description": "Dropdown under Examples: a sheet with a 1px ink border, bold title over a one-line story.",
+      "html": "<ul class=\"ds-menu\"><li><button><strong>Orders API</strong><span>A tighter limit, a removed status and a new enum value.</span></button></li><li><button><strong>Users API</strong><span>A nullable field in a response.</span></button></li></ul>",
+      "css": ".ds-menu{width:min(380px,90vw);margin:0;padding:4px 0;list-style:none;border:1px solid var(--ink,#17191a);background:var(--sheet,#fbfbf9);color:var(--ink,#17191a);font-family:var(--sans,'Instrument Sans',system-ui,sans-serif);}.ds-menu button{display:grid;gap:2px;width:100%;padding:12px 16px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;}.ds-menu button span{color:var(--ink-2,#474b4d);font-size:0.875rem;}.ds-menu button:hover,.ds-menu button:focus-visible{background:var(--shell-tint,#e3e6e6);}.ds-menu button:focus-visible{outline:2px solid var(--shell,#26292b);outline-offset:-2px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Inspection Bench",
+    "overview": "**Creative North Star: \"The Inspection Bench\"**\n\nBreakline reads an API change the way a machinist reads a new drawing: the API is the hole, every client is a shaft already cut to the old drawing, and the question is whether the parts already made still go. The page is an inspection bench. A machine-tool charcoal band runs across the top; below it lies surface-plate grey, and on that sit white report sheets with 1px rules. The working instrument is the inspection chart: a table on report paper ruled with a fine 12px drawing grid, one row per changed operation with its method and path as the part number, and two plug gauges per row, one for clients sending requests and one for clients reading responses.\n\nThe world is steel, paper and ink. Words are set in Instrument Sans, a plain contemporary grotesque; everything copied from the documents (methods, paths, fields, line numbers, versions, counts, the bump) is Chivo Mono, so it reads as stamped on the part. The interface is dense and operational, recomputing as the reviewer types, and it refuses the category default for diffs: a red and green line-by-line text diff. Nothing in Breakline is green.\n\nColour is a two-owner vocabulary. Gauge red belongs to breaking changes, the lit NO GO end where old clients stop. Tolerance ochre belongs to \"may break\", the band inside the gauge handle. Safe and go are plain ink. Everything else is ink on paper, sheet and steel, and every coloured state also says its word.",
+    "keyCharacteristics": [
+      "Charcoal header band; surface-plate grey ground; white sheet panels with 1px rules; square corners everywhere.",
+      "The inspection chart: report paper with a 12px drawing grid, fixed 48px rows, a 2px ink rule under the column heads, two plug gauges per operation.",
+      "Two owned colours (red for breaking, ochre for may break), each always beside a word.",
+      "Two fonts with fixed roles: Instrument Sans for every sentence, Chivo Mono for everything taken from the documents.",
+      "Rank carried by weight, 2px ink rules and the ink-bordered verdict, not by size.",
+      "No shadows, no rounded corners, no shaded gradients, no green."
+    ],
+    "rules": [
+      {
+        "name": "The No-Go Red Rule",
+        "body": "Red means old clients break: the NO GO pin, the \"No go\" word, the \"Breaks clients\" tag and the breaking count. It is never an error colour, a highlight, a hover or a brand colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tolerance Rule",
+        "body": "Ochre means some clients may break: the band in the gauge handle, the \"Check\" word, the \"May break some\" tag and the may-break count. Nothing else is ochre.",
+        "section": "colors"
+      },
+      {
+        "name": "The Word Beside It Rule",
+        "body": "No colour tells a state alone. Every gauge says \"No go\", \"Check\", \"Go\" or \"Unchanged\"; every change carries \"Breaks clients\", \"May break some\" or \"Safe\"; every verdict count has its label.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Green Rule",
+        "body": "Safe and go are drawn in ink. Nothing in Breakline is green, and nothing reads as a text diff.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stamped On The Part Rule",
+        "body": "Anything taken from the documents or computed from them (a method, path, field, line number, version, bump or count) is Chivo Mono; every sentence Breakline writes is Instrument Sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fixed Steps Rule",
+        "body": "Mono never scales fluidly; it sits on 0.75, 0.8125 and 0.875rem, and 1.1875rem for the verdict figures. Only the verdict sentence uses clamp().",
+        "section": "typography"
+      },
+      {
+        "name": "The One Row Height Rule",
+        "body": "Every operation in the chart takes the same 48px row and the same column rhythm, so the board reads down at a glance and a red NO GO end lines up with every other.",
+        "section": "layout"
+      },
+      {
+        "name": "The Claim And Proof Rule",
+        "body": "Every change pairs its claim with its proof: the field and reason, then the line in the version in use and the line in the proposed version, both in mono.",
+        "section": "layout"
+      },
+      {
+        "name": "The On The Bench Rule",
+        "body": "Nothing floats. A surface is promoted by material (paper on sheet on plate), a heavier ink rule or a shaded strip, never by shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Straight Angles Rule",
+        "body": "Gauge drawings use rectangles and straight lines only; no curves, no rounded ends, no arcs.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep gauge red for breaking changes and tolerance ochre for may-break changes; ink for everything else.",
+      "Do print every state as a word beside its colour: \"No go\", \"Check\", \"Go\", \"Unchanged\", \"Breaks clients\", \"May break some\", \"Safe\".",
+      "Do set every value from the documents (methods, paths, fields, line numbers, versions, the bump, counts) in Chivo Mono at its fixed steps, and every sentence in Instrument Sans.",
+      "Do give every chart row the same 48px height and keep the two sides of the wire in their own gauge columns.",
+      "Do pair each change with its line in both files.",
+      "Do keep the drawing grid on the inspection chart's paper only."
+    ],
+    "donts": [
+      "Don't draw a red and green line diff, or use green anywhere.",
+      "Don't add shadows, shaded gradients or rounded corners to panels, buttons, tabs, tags, inputs or gauges.",
+      "Don't draw curves in a gauge; rectangles and straight diagonals only.",
+      "Don't use red for form errors or the problems list; errors are ink in a bordered box.",
+      "Don't use red or ochre as accents, highlights, hover states or brand colour.",
+      "Don't scale the mono face fluidly or set either face at weights the build does not load (400 and 700 only)."
+    ]
+  }
+}
