@@ -47,6 +47,12 @@ await same.locator('#new-input').fill(await same.locator('#old-input').inputValu
 await same.waitForTimeout(400)
 await shot(same, 'desktop-same')
 
+const check = await page(1440, 900, '/')
+const oldText = await check.locator('#old-input').inputValue()
+await check.locator('#new-input').fill(oldText.replace('enum: [pending, paid, shipped, cancelled]', 'enum: [pending, paid, on_hold, shipped, cancelled]'))
+await check.waitForTimeout(400)
+await check.locator('#chart').screenshot({ path: `${out}/desktop-chart-check.png` })
+
 const empty = await page(1440, 900, '/')
 await empty.locator('#old-input').fill('')
 await empty.waitForTimeout(300)
@@ -62,6 +68,8 @@ await shot(t, 'tablet', { fullPage: true })
 const m = await page(390, 844, '/?e=orders')
 await shot(m, 'mobile')
 await shot(m, 'mobile-full', { fullPage: true })
+await m.locator('#chart').screenshot({ path: `${out}/mobile-chart.png` })
+await t.locator('#chart').screenshot({ path: `${out}/tablet-chart.png` })
 const mobileOverflow = await m.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
 
 await browser.close()

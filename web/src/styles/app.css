@@ -98,7 +98,7 @@ a {
   align-items: center;
   justify-content: center;
   gap: var(--s-2);
-  min-height: 40px;
+  min-height: 44px;
   padding: 0 var(--s-4);
   border: 1px solid transparent;
   background: none;
@@ -297,7 +297,7 @@ a {
 .text-input,
 .mono-input {
   width: 100%;
-  min-height: 40px;
+  min-height: 44px;
   padding: 0 var(--s-3);
   border: 1px solid var(--ink-3);
   background: var(--sheet);
@@ -379,8 +379,7 @@ a {
 .verdict-facts div {
   display: flex;
   align-items: baseline;
-  justify-content: space-between;
-  gap: var(--s-4);
+  gap: var(--s-3);
   padding: var(--s-2) 0;
   border-bottom: 1px solid var(--rule-2);
 }
@@ -394,8 +393,11 @@ a {
 }
 
 .verdict-facts dd {
+  min-width: 3ch;
   margin: 0;
+  font-size: 1.1875rem;
   font-weight: 700;
+  text-align: right;
 }
 
 /* Findings. */
@@ -434,28 +436,6 @@ a {
 
 .finding-n {
   color: var(--ink-3);
-}
-
-.sev {
-  padding: 1px 6px;
-  border: 1px solid var(--ink-2);
-  font-size: 0.8125rem;
-  font-weight: 700;
-  white-space: nowrap;
-}
-
-.sev-high {
-  border-color: var(--red);
-  background: var(--red);
-  color: var(--sheet);
-}
-
-.sev-medium {
-  border-color: var(--ink);
-}
-
-.sev-low {
-  border-style: dashed;
 }
 
 .finding-where {
@@ -637,21 +617,21 @@ a {
     display: contents;
   }
 
-  .p-old {
+  .col-right > * {
     order: 1;
   }
 
-  .p-new {
+  .p-old {
     order: 2;
   }
 
-  .example-story {
+  .p-new {
     order: 3;
-    margin-top: 0;
   }
 
-  .col-right > * {
+  .example-story {
     order: 4;
+    margin-top: 0;
   }
 
   .tabs {
@@ -659,7 +639,7 @@ a {
   }
 
   .code-input {
-    height: 200px;
+    height: 160px;
   }
 }
 
@@ -746,13 +726,27 @@ a {
 }
 
 .bump {
+  display: grid;
+  gap: var(--s-1);
+  padding: var(--s-3) var(--s-5);
+  border-bottom: 2px dashed var(--ink-3);
+  color: var(--ink-2);
+}
+
+.bump-line {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: var(--s-3);
-  padding: var(--s-3) var(--s-5);
-  border-bottom: 2px dashed var(--ink-3);
-  color: var(--ink-2);
+}
+
+.bump-declared {
+  font-size: 0.75rem;
+}
+
+.bump-declared.is-short {
+  color: var(--red-ink);
+  font-weight: 700;
 }
 
 .bump strong {
@@ -784,7 +778,6 @@ a {
 
 .chart {
   width: 100%;
-  min-width: 620px;
   border-collapse: collapse;
   table-layout: fixed;
 }
@@ -794,7 +787,7 @@ a {
 }
 
 .chart .w-gauge {
-  width: 220px;
+  width: clamp(240px, 19vw, 280px);
 }
 
 .chart th,
@@ -816,11 +809,13 @@ a {
 }
 
 .chart tbody tr.is-open {
-  background: var(--sheet-2);
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+  background: var(--shell-tint);
 }
 
-.chart tbody tr.is-open th {
-  box-shadow: none;
+.chart tbody tr.is-open .op-btn {
+  font-weight: 700;
 }
 
 .op-btn {
@@ -852,23 +847,40 @@ a {
 }
 
 .gauge-word {
-  min-width: 64px;
+  min-width: 72px;
   font-weight: 700;
+  white-space: nowrap;
+}
+
+.gauge-side {
+  display: none;
+}
+
+.plug {
+  flex: none;
+  width: 100%;
+  max-width: 96px;
+  height: auto;
 }
 
 .gauge-count {
   color: var(--ink-2);
+  white-space: nowrap;
 }
 
 .plug rect {
   stroke: var(--ink);
-  stroke-width: 2;
+  stroke-width: 1.5;
   fill: var(--paper);
 }
 
 .plug .plug-handle {
-  fill: var(--ink-3);
-  stroke: none;
+  fill: var(--sheet-2);
+}
+
+.plug .plug-knurl {
+  stroke: var(--ink-3);
+  stroke-width: 1;
 }
 
 .plug .plug-check {
@@ -876,12 +888,13 @@ a {
   stroke: none;
 }
 
-.plug.is-none rect {
+.plug.is-none rect,
+.plug.is-none .plug-knurl {
   stroke: var(--rule);
 }
 
-.plug.is-none .plug-handle {
-  fill: var(--rule);
+.plug.is-go .plug-go {
+  fill: var(--ink);
 }
 
 .plug.is-nogo .plug-nogo {
@@ -990,10 +1003,9 @@ a {
 }
 
 .changelog {
-  max-height: 420px;
   margin: 0;
   padding: var(--s-4) var(--s-5);
-  overflow: auto;
+  overflow-x: auto;
   font-size: 0.8125rem;
   line-height: 1.6;
   white-space: pre-wrap;
@@ -1002,33 +1014,6 @@ a {
 @media (max-width: 760px) {
   .chart-scroll {
     margin-inline: var(--s-4);
-  }
-
-  /* On a phone the gauges keep their word and count; the drawing returns on wider screens. */
-  .chart {
-    min-width: 0;
-  }
-
-  .chart .w-gauge {
-    width: 96px;
-  }
-
-  .plug {
-    display: none;
-  }
-
-  .gauge {
-    flex-wrap: wrap;
-    gap: 0 var(--s-1);
-  }
-
-  .gauge-word {
-    min-width: 0;
-  }
-
-  .chart th,
-  .chart td {
-    padding-inline: var(--s-2);
   }
 
   .changes,
@@ -1040,5 +1025,63 @@ a {
   .verdict-side {
     border-top: 1px solid var(--rule);
     border-left: 0;
+  }
+}
+
+/* Below wide desktop the chart stacks: the operation on its own line, the two gauges side by side under it. */
+@media (max-width: 1180px) {
+  .chart,
+  .chart tbody,
+  .chart th,
+  .chart td {
+    display: block;
+  }
+
+  .chart colgroup,
+  .chart thead {
+    display: none;
+  }
+
+  .chart tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    height: auto;
+    padding: var(--s-2) 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .chart tbody th {
+    grid-column: 1 / -1;
+  }
+
+  .chart th,
+  .chart td {
+    border-bottom: 0;
+  }
+
+  .chart td {
+    padding-block: var(--s-1);
+  }
+
+  .gauge-side {
+    display: block;
+    color: var(--ink-2);
+    font-size: 0.8125rem;
+  }
+
+  .op-btn {
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+}
+
+@media (max-width: 480px) {
+  .gauge {
+    flex-wrap: wrap;
+    gap: var(--s-1) var(--s-2);
+  }
+
+  .plug {
+    flex-basis: 100%;
   }
 }

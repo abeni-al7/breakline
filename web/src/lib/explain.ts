@@ -1,10 +1,11 @@
 // The Explain prompt: the changes, numbered so the answer can cite them. The documents stay in the tab.
 
 import { VERDICT_TEXT, type Report } from '@breakline/core'
+import { ordered } from './view.ts'
 
 export function buildPrompt(r: Report): string {
   const lines = ['You are helping an engineer review a change to an HTTP API described by OpenAPI.', `Verdict: ${VERDICT_TEXT[r.verdict].title}. Suggested version bump: ${r.bump}.`, 'Changes (C number, grade, operation, where, what):']
-  r.changes.forEach((c, i) => lines.push(`C${i + 1} (${c.level}) ${c.op}, ${c.where}: ${c.title}. ${c.detail}`.replaceAll('`', '')))
+  ordered(r).forEach((c, i) => lines.push(`C${i + 1} (${c.level}) ${c.op}, ${c.where}: ${c.title}. ${c.detail}`.replaceAll('`', '')))
   lines.push(
     '',
     'In plain English, under 160 words:',

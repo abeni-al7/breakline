@@ -1,32 +1,34 @@
 import type { Change, Report } from '@breakline/core'
-import { GAUGE_WORD, gauge, rows, type Gauge } from '../lib/view.ts'
+import { GAUGE_WORD, gauge, gaugeCount, rows, type Gauge } from '../lib/view.ts'
 
-/** A plug gauge: GO end on the left, NO GO end on the right. Straight lines only. */
+/** A plug gauge: a long GO pin, a knurled handle, a short NO GO pin. The lit part is the reading. */
 function PlugGauge({ state }: { state: Gauge }) {
   return (
-    <svg className={`plug is-${state}`} width="112" height="18" viewBox="0 0 112 18" aria-hidden="true">
-      <rect className="plug-go" x="1" y="3" width="30" height="12" />
-      <rect className="plug-handle" x="31" y="6" width="50" height="6" />
-      <rect className="plug-check" x="44" y="6" width="24" height="6" />
-      <rect className="plug-nogo" x="81" y="1" width="30" height="16" />
+    <svg className={`plug is-${state}`} viewBox="0 0 120 20" aria-hidden="true">
+      <rect className="plug-go" x="1" y="6" width="34" height="8" />
+      <rect className="plug-handle" x="35" y="3" width="50" height="14" />
+      <path className="plug-knurl" d="M41 17 L49 3 M49 17 L57 3 M57 17 L65 3 M65 17 L73 3" />
+      <rect className="plug-check" x="74" y="3" width="11" height="14" />
+      <rect className="plug-nogo" x="85" y="4" width="34" height="12" />
     </svg>
   )
 }
 
 function Cell({ changes, side }: { changes: Change[]; side: string }) {
   const state = gauge(changes)
-  const breaking = changes.filter((c) => c.level === 'breaking').length
-  const risky = changes.filter((c) => c.level === 'risky').length
-  const count = breaking || risky || changes.length
+  const count = gaugeCount(changes)
   return (
     <td className={`gauge-cell is-${state}`}>
-      <span className="gauge">
+      <span className="gauge-side" aria-hidden="true">
+        {side}
+      </span>
+      <span className="gauge" aria-hidden="true">
         <PlugGauge state={state} />
         <span className="gauge-word">{GAUGE_WORD[state]}</span>
-        {state !== 'none' && <span className="gauge-count mono">{count}</span>}
+        {count.shown && <span className="gauge-count mono">{count.shown}</span>}
       </span>
       <span className="visually-hidden">
-        {side}: {GAUGE_WORD[state]}, {changes.length} changes
+        {side}: {count.spoken}
       </span>
     </td>
   )

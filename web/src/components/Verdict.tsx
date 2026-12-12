@@ -1,13 +1,15 @@
 import { VERDICT_TEXT, changelog, type Report } from '@breakline/core'
 import { Check, Copy } from 'lucide-react'
+import { declared } from '../lib/view.ts'
 import { useCopied } from './useCopied.ts'
 
 export function VerdictBand({ report }: { report: Report }) {
   const v = VERDICT_TEXT[report.verdict]
+  const d = declared(report)
   const facts: [string, number, string][] = [
-    ['Break clients', report.counts.breaking, 'breaking'],
-    ['May break some', report.counts.risky, 'risky'],
-    ['Safe', report.counts.safe, 'safe'],
+    ['Breaking changes', report.counts.breaking, 'breaking'],
+    ['May break some clients', report.counts.risky, 'risky'],
+    ['Safe changes', report.counts.safe, 'safe'],
   ]
   return (
     <section className={`panel verdict is-${report.verdict}`} aria-labelledby="verdict-h">
@@ -16,15 +18,23 @@ export function VerdictBand({ report }: { report: Report }) {
         <p>{v.line}</p>
       </div>
       <div className="verdict-side">
-        <p className="bump">
-          <span>Version bump</span>
-          <strong className="mono">{report.bump === 'none' ? 'none' : report.bump}</strong>
-        </p>
+        <div className="bump">
+          <p className="bump-line">
+            <span>Version bump needed</span>
+            <strong className="mono">{report.bump}</strong>
+          </p>
+          {d && (
+            <p className={`bump-declared mono${d.short ? ' is-short' : ''}`}>
+              {d.from} to {d.to}, {d.bump === 'none' ? 'unchanged' : `declared ${d.bump}`}
+              {d.short && <span className="bump-warn">: too small for these changes</span>}
+            </p>
+          )}
+        </div>
         <dl className="verdict-facts">
           {facts.map(([k, n, level]) => (
             <div key={k} className={n ? `has-${level}` : ''}>
-              <dt>{k}</dt>
               <dd className="mono">{n}</dd>
+              <dt>{k}</dt>
             </div>
           ))}
         </dl>
